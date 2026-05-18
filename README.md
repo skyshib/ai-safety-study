@@ -133,14 +133,28 @@ next_review = today + interval days
 
 Quiz percentage → quality: 90+ = 5, 70+ = 4, 50+ = 3, 30+ = 2, 10+ = 1, <10 = 0.
 
-## Costs (rough, per Claude Code session)
+## Costs
 
-| Command | Opus 4.x | Sonnet 4.x |
+**The scripts make zero Anthropic API calls.** Everything they hit (arXiv, LessWrong GraphQL, Semantic Scholar, CrossRef) is a free public API. The Mac LaunchAgents, curator, queue watcher, and PDF annotation extractor have no per-use cost.
+
+**Only the slash commands** (`/paper-review`, `/sr-review`, `/find-papers`) use Claude, via whatever Claude Code is authenticated as:
+
+| Your Claude Code auth | Cost per slash command |
+|---|---|
+| **Claude Pro / Max subscription** | $0 — covered by your subscription; counts toward your usage quota |
+| **`ANTHROPIC_API_KEY`** (pay-per-token) | See table below |
+
+To check which one you're using: `echo $ANTHROPIC_API_KEY` — empty means you're on subscription.
+
+### Pay-per-token estimates (API-key users only)
+
+| Command | Opus | Sonnet |
 |---|---|---|
 | `/paper-review` (full 4-stage) | ~$1-2 | ~$0.20-0.40 |
 | `/sr-review` (3 papers) | ~$0.60-1.20 | ~$0.10-0.20 |
+| `/find-papers` | ~$0.10 | ~$0.02 |
 
-The plugin defaults to Opus (better quiz quality + feedback). To switch to Sonnet, edit the `model:` field in `plugin/plugins/paper-review/commands/*.md`.
+The plugin defaults to Opus (better quiz quality + corrective feedback). To switch to Sonnet, edit the `model:` field in `plugin/plugins/paper-review/commands/*.md`.
 
 ## Uninstall
 
