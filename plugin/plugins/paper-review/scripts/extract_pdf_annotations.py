@@ -144,12 +144,15 @@ def extract(pdf_path, out_dir):
                     "content": (info.get("content") or "").strip(),
                     "author": info.get("title", ""),
                 })
-            elif atype == "Ink":
+            elif atype in ("Ink", "Stamp"):
+                # iOS Markup writes Apple Pencil strokes as Stamp-type image
+                # annotations, not Ink. Render either to PNG for multimodal transcription.
                 ink_idx += 1
                 png_path = render_ink_pngs(page, rect, out_dir, page_num, ink_idx)
                 handwritten.append({
                     "page": page_num,
                     "rect": list(rect),
+                    "kind": atype.lower(),
                     "ink_on_white_path": str(png_path),
                     "ink_on_pdf_path": str(png_path),
                     "surrounding_text": text_around_rect(page, rect),
