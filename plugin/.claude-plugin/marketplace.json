@@ -1,9 +1,9 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "ai-safety-study",
-  "description": "Personal AI safety study workflow — adapted from tbuckworth/paper-review for URL + iPad-photo notes",
+  "description": "AI safety daily-reading + spaced-repetition workflow. Adapted from tbuckworth/paper-review for iPad reading via iCloud Drive.",
   "owner": {
-    "name": "skylar"
+    "name": "ai-safety-study"
   },
   "plugins": [
     {
