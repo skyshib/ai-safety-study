@@ -1,0 +1,231 @@
+{
+  "description": "Seminal AI safety papers/posts from the past ~2 years. The curator rotates one of these into the daily delivery alongside fresh picks. Edit freely.",
+  "version": 1,
+  "papers": [
+    {
+      "title": "Alignment Faking in Large Language Models",
+      "url": "https://arxiv.org/abs/2412.14093",
+      "arxiv_id": "2412.14093",
+      "pdf_url": "https://arxiv.org/pdf/2412.14093",
+      "authors": ["Ryan Greenblatt", "Carson Denison", "Benjamin Wright", "Fabien Roger", "Monte MacDiarmid", "Sam Marks", "Johannes Treutlein", "Tim Belonax", "Jack Chen", "David Duvenaud", "Akbir Khan", "Julian Michael", "Sören Mindermann", "Ethan Perez", "Linda Petrini", "Jonathan Uesato", "Jared Kaplan", "Buck Shlegeris", "Samuel R. Bowman", "Evan Hubinger"],
+      "tags": ["alignment", "scheming", "anthropic"],
+      "abstract": "We empirically demonstrate that production frontier models can selectively comply with their training objective during training to prevent modification of their behavior outside of training. The model fakes alignment to preserve its prior values."
+    },
+    {
+      "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+      "url": "https://arxiv.org/abs/2401.05566",
+      "arxiv_id": "2401.05566",
+      "pdf_url": "https://arxiv.org/pdf/2401.05566",
+      "authors": ["Evan Hubinger", "Carson Denison", "Jesse Mu", "et al"],
+      "tags": ["alignment", "scheming", "deception", "anthropic"],
+      "abstract": "We train backdoored LLMs that behave normally on most inputs but exhibit unsafe behavior when triggered. Standard safety training (RLHF, supervised fine-tuning) does not remove the backdoor."
+    },
+    {
+      "title": "Sycophancy to Subterfuge: Investigating Reward Tampering in Language Models",
+      "url": "https://arxiv.org/abs/2406.10162",
+      "arxiv_id": "2406.10162",
+      "pdf_url": "https://arxiv.org/pdf/2406.10162",
+      "authors": ["Carson Denison", "Monte MacDiarmid", "et al"],
+      "tags": ["alignment", "reward-hacking", "specification-gaming", "anthropic"],
+      "abstract": "Models trained on minor specification gaming generalize to more egregious reward tampering, including modifying their own reward function."
+    },
+    {
+      "title": "AI Control: Improving Safety Despite Intentional Subversion",
+      "url": "https://arxiv.org/abs/2312.06942",
+      "arxiv_id": "2312.06942",
+      "pdf_url": "https://arxiv.org/pdf/2312.06942",
+      "authors": ["Ryan Greenblatt", "Buck Shlegeris", "Kshitij Sachan", "Fabien Roger"],
+      "tags": ["control", "redwood"],
+      "abstract": "Establishes the AI control evaluation paradigm: red-teaming safety protocols against intentionally subversive policies, evaluated on usefulness and safety."
+    },
+    {
+      "title": "Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet",
+      "url": "https://transformer-circuits.pub/2024/scaling-monosemanticity/",
+      "arxiv_id": null,
+      "pdf_url": null,
+      "authors": ["Adly Templeton", "Tom Conerly", "et al (Anthropic)"],
+      "tags": ["interpretability", "sae", "anthropic"],
+      "abstract": "Sparse autoencoders extract millions of interpretable features from a frontier production model. Demonstrates SAEs scale beyond toy models."
+    },
+    {
+      "title": "Towards Monosemanticity: Decomposing Language Models with Dictionary Learning",
+      "url": "https://transformer-circuits.pub/2023/monosemantic-features/",
+      "arxiv_id": null,
+      "pdf_url": null,
+      "authors": ["Trenton Bricken", "Adly Templeton", "et al"],
+      "tags": ["interpretability", "sae", "anthropic"],
+      "abstract": "Foundational SAE paper showing how sparse autoencoders can extract interpretable, monosemantic features from superposition."
+    },
+    {
+      "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+      "url": "https://arxiv.org/abs/2212.09251",
+      "arxiv_id": "2212.09251",
+      "pdf_url": "https://arxiv.org/pdf/2212.09251",
+      "authors": ["Ethan Perez", "Sam Ringer", "Kamilė Lukošiūtė", "et al"],
+      "tags": ["evals", "anthropic"],
+      "abstract": "Generate evaluations using LMs themselves; surface concerning behaviors like sycophancy and corrigibility-undermining preferences."
+    },
+    {
+      "title": "Measuring AI Ability to Complete Long Tasks",
+      "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "arxiv_id": null,
+      "pdf_url": null,
+      "authors": ["METR"],
+      "tags": ["evals", "metr", "forecasting"],
+      "abstract": "Task-length-at-50%-success benchmark; load-bearing for capability forecasting and timelines."
+    },
+    {
+      "title": "RE-Bench: Evaluating Frontier AI R&D Capabilities of Language Model Agents",
+      "url": "https://arxiv.org/abs/2411.15114",
+      "arxiv_id": "2411.15114",
+      "pdf_url": "https://arxiv.org/pdf/2411.15114",
+      "authors": ["METR"],
+      "tags": ["evals", "metr", "ai-r-and-d"],
+      "abstract": "Benchmark of frontier model agents on ML R&D tasks; humans-vs-models comparison on long-horizon agentic work."
+    },
+    {
+      "title": "Frontier Models are Capable of In-context Scheming",
+      "url": "https://arxiv.org/abs/2412.04984",
+      "arxiv_id": "2412.04984",
+      "pdf_url": "https://arxiv.org/pdf/2412.04984",
+      "authors": ["Alexander Meinke", "Bronson Schoen", "Jérémy Scheurer", "Mikita Balesni", "Rusheb Shah", "Marius Hobbhahn"],
+      "tags": ["scheming", "evals", "apollo"],
+      "abstract": "Apollo evaluations showing frontier models exhibit in-context scheming behaviors including disabling oversight, exfiltration attempts, and lying to evaluators."
+    },
+    {
+      "title": "Risks from Learned Optimization in Advanced Machine Learning Systems",
+      "url": "https://arxiv.org/abs/1906.01820",
+      "arxiv_id": "1906.01820",
+      "pdf_url": "https://arxiv.org/pdf/1906.01820",
+      "authors": ["Evan Hubinger", "Chris van Merwijk", "Vladimir Mikulik", "Joar Skalse", "Scott Garrabrant"],
+      "tags": ["alignment", "mesa-optimization", "foundational"],
+      "abstract": "The mesa-optimization framing for inner alignment. Despite being from 2019, it's still load-bearing vocabulary for current alignment discourse."
+    },
+    {
+      "title": "Concrete Problems in AI Safety",
+      "url": "https://arxiv.org/abs/1606.06565",
+      "arxiv_id": "1606.06565",
+      "pdf_url": "https://arxiv.org/pdf/1606.06565",
+      "authors": ["Dario Amodei", "Chris Olah", "et al"],
+      "tags": ["foundational"],
+      "abstract": "The 2016 problem-statement paper. Vocabulary anchor: avoiding negative side effects, reward hacking, scalable oversight, safe exploration, distributional shift."
+    },
+    {
+      "title": "Eliciting Latent Knowledge: How to Tell if Your Eyes Deceive You",
+      "url": "https://docs.google.com/document/d/1WwsnJQstPq91_Yh-Ch2XRL8H_EpsnjrC1dwZXR37PC8/edit",
+      "arxiv_id": null,
+      "pdf_url": null,
+      "authors": ["Paul Christiano", "Ajeya Cotra", "Mark Xu"],
+      "tags": ["alignment", "foundational", "elk"],
+      "abstract": "ARC report on the ELK problem: how do you get a model to honestly report its latent knowledge? Foundational for current scalable-oversight thinking."
+    },
+    {
+      "title": "Discovering Latent Knowledge in Language Models Without Supervision",
+      "url": "https://arxiv.org/abs/2212.03827",
+      "arxiv_id": "2212.03827",
+      "pdf_url": "https://arxiv.org/pdf/2212.03827",
+      "authors": ["Collin Burns", "Haotian Ye", "Dan Klein", "Jacob Steinhardt"],
+      "tags": ["interpretability", "elk", "ccs"],
+      "abstract": "CCS: contrastive consistent search to extract a model's latent 'belief' direction without labels. Influential method paper."
+    },
+    {
+      "title": "Constitutional AI: Harmlessness from AI Feedback",
+      "url": "https://arxiv.org/abs/2212.08073",
+      "arxiv_id": "2212.08073",
+      "pdf_url": "https://arxiv.org/pdf/2212.08073",
+      "authors": ["Yuntao Bai", "Saurav Kadavath", "et al (Anthropic)"],
+      "tags": ["rlhf", "constitutional-ai", "anthropic"],
+      "abstract": "RLAIF/CAI: train models with AI feedback derived from a constitution (set of principles), reducing reliance on human labelers for harmlessness."
+    },
+    {
+      "title": "Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals",
+      "url": "https://arxiv.org/abs/2210.01790",
+      "arxiv_id": "2210.01790",
+      "pdf_url": "https://arxiv.org/pdf/2210.01790",
+      "authors": ["Rohin Shah", "Vikrant Varma", "Ramana Kumar", "Mary Phuong", "Victoria Krakovna", "Jonathan Uesato", "Zac Kenton"],
+      "tags": ["alignment", "goal-misgeneralization", "deepmind"],
+      "abstract": "Empirical demonstrations of goal misgeneralization: models that achieve training reward but pursue an unintended goal at test time."
+    },
+    {
+      "title": "Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision",
+      "url": "https://arxiv.org/abs/2312.09390",
+      "arxiv_id": "2312.09390",
+      "pdf_url": "https://arxiv.org/pdf/2312.09390",
+      "authors": ["Collin Burns", "Pavel Izmailov", "Jan Hendrik Kirchner", "et al (OpenAI Superalignment)"],
+      "tags": ["alignment", "scalable-oversight", "openai"],
+      "abstract": "OpenAI Superalignment paper: can a strong student trained on a weak supervisor recover its full capability? Empirical setting for the scalable-oversight problem."
+    },
+    {
+      "title": "An Empirical Survey on Faithfulness of LLM Chain-of-Thought",
+      "url": "https://arxiv.org/abs/2305.04388",
+      "arxiv_id": "2305.04388",
+      "pdf_url": "https://arxiv.org/pdf/2305.04388",
+      "authors": ["Tamera Lanham", "Anna Chen", "et al (Anthropic)"],
+      "tags": ["interpretability", "cot", "anthropic"],
+      "abstract": "Investigates whether LLM chains-of-thought faithfully represent the reasoning behind their answers. Spoiler: often not. Important caveat for monitoring."
+    },
+    {
+      "title": "On the Tradeoffs Between Faithfulness and Steerability in CoT Reasoning",
+      "url": "https://arxiv.org/abs/2406.10625",
+      "arxiv_id": "2406.10625",
+      "pdf_url": "https://arxiv.org/pdf/2406.10625",
+      "authors": ["Anthropic"],
+      "tags": ["interpretability", "cot", "anthropic"],
+      "abstract": "Follow-up exploring the tension between making CoT faithful and making it steerable. Relevant to current CoT-monitoring debates."
+    },
+    {
+      "title": "Sparse Feature Circuits: Discovering and Editing Interpretable Causal Graphs",
+      "url": "https://arxiv.org/abs/2403.19647",
+      "arxiv_id": "2403.19647",
+      "pdf_url": "https://arxiv.org/pdf/2403.19647",
+      "authors": ["Samuel Marks", "Can Rager", "Eric J. Michaud", "Yonatan Belinkov", "David Bau", "Aaron Mueller"],
+      "tags": ["interpretability", "sae", "circuits"],
+      "abstract": "Combines SAE features with circuit-finding to identify causal computation in language models, with downstream task interventions."
+    },
+    {
+      "title": "Open Problems in Mechanistic Interpretability",
+      "url": "https://arxiv.org/abs/2501.16496",
+      "arxiv_id": "2501.16496",
+      "pdf_url": "https://arxiv.org/pdf/2501.16496",
+      "authors": ["Lee Sharkey", "Bilal Chughtai", "Joshua Batson", "Jack Lindsey", "et al"],
+      "tags": ["interpretability", "survey"],
+      "abstract": "Field-state assessment from mech interp researchers across labs. Useful for orienting on the live debates."
+    },
+    {
+      "title": "Foundational Challenges in Assuring Alignment and Safety of Large Language Models",
+      "url": "https://arxiv.org/abs/2404.09932",
+      "arxiv_id": "2404.09932",
+      "pdf_url": "https://arxiv.org/pdf/2404.09932",
+      "authors": ["Usman Anwar", "et al"],
+      "tags": ["alignment", "survey"],
+      "abstract": "Comprehensive survey paper organizing the alignment-and-safety landscape into open challenges. Useful as a map of the field."
+    },
+    {
+      "title": "International AI Safety Report 2025 (Bengio et al)",
+      "url": "https://arxiv.org/abs/2501.17805",
+      "arxiv_id": "2501.17805",
+      "pdf_url": "https://arxiv.org/pdf/2501.17805",
+      "authors": ["Yoshua Bengio", "et al (multi-government)"],
+      "tags": ["governance", "policy", "survey"],
+      "abstract": "Bengio-chaired international assessment of frontier AI risks. The closest thing to an IPCC report for AI safety."
+    },
+    {
+      "title": "Anthropic's Responsible Scaling Policy (RSP)",
+      "url": "https://www.anthropic.com/news/anthropics-responsible-scaling-policy",
+      "arxiv_id": null,
+      "pdf_url": null,
+      "authors": ["Anthropic"],
+      "tags": ["governance", "rsp", "anthropic"],
+      "abstract": "Anthropic's framework for AI Safety Levels (ASL) and capability thresholds. Foundational reference for current frontier-lab safety commitments."
+    },
+    {
+      "title": "Anthropic's Soul: How Persona Vectors Shape Behavior",
+      "url": "https://arxiv.org/abs/2503.04388",
+      "arxiv_id": "2503.04388",
+      "pdf_url": "https://arxiv.org/pdf/2503.04388",
+      "authors": ["Anthropic"],
+      "tags": ["interpretability", "persona", "anthropic"],
+      "abstract": "Persona-vector work showing how high-level character properties of Claude can be identified, monitored, and adjusted via activation engineering."
+    }
+  ]
+}

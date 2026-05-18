@@ -1,0 +1,22 @@
+# Personal data — never commit
+reviews/*.md
+!reviews/.gitkeep
+papers/
+inbox/*.jpg
+inbox/*.jpeg
+inbox/*.png
+inbox/*.heic
+inbox/*.HEIC
+inbox/processed/
+!inbox/processed/.gitkeep
+
+# OS
+.DS_Store
+__pycache__/
+*.pyc
+
+# Claude Code local state
+.claude/
+
+# Build artifacts
+node_modules/

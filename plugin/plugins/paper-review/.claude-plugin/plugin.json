@@ -1,0 +1,8 @@
+{
+  "name": "paper-review",
+  "description": "AI safety paper review: URL or iPad photo notes -> Bloom's taxonomy quiz -> SM-2 spaced repetition.",
+  "version": "0.1.0",
+  "author": {
+    "name": "skylar"
+  }
+}

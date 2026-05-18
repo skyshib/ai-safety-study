@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.__USER__.ai-safety-queue-watcher</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>-l</string>
+        <string>-c</string>
+        <string>cd __DATA_REPO__ &amp;&amp; __UV_BIN__ run --python 3.12 --with httpx plugin/plugins/paper-review/scripts/process_queue.py</string>
+    </array>
+
+    <key>WatchPaths</key>
+    <array>
+        <string>__ICLOUD_DIR__/_pending.txt</string>
+    </array>
+
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/ai-safety-queue-watcher.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/ai-safety-queue-watcher.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>__USER_BIN__:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+        <key>AI_SAFETY_STUDY_HOME</key>
+        <string>__DATA_REPO__</string>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-safety-study",
+  "description": "Personal AI safety study workflow — adapted from tbuckworth/paper-review for URL + iPad-photo notes",
+  "owner": {
+    "name": "skylar"
+  },
+  "plugins": [
+    {
+      "name": "paper-review",
+      "description": "Daily paper-review workflow: URL or photo notes -> Bloom's quiz -> SM-2 spaced repetition. Adapted for iPad + handwritten notes.",
+      "version": "0.1.0",
+      "source": "./plugins/paper-review",
+      "category": "productivity"
+    }
+  ]
+}
