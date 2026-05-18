@@ -1,0 +1,28 @@
+ai-safety-study
+================
+
+This project is a fork and adaptation of the `paper-review` plugin from
+Titus Buckworth's claude-remote-setup repository.
+
+  Original work:   Titus Buckworth (https://github.com/tbuckworth)
+  Original repo:   https://github.com/tbuckworth/claude-remote-setup
+  Original plugin: https://github.com/tbuckworth/claude-remote-setup/tree/main/plugins/paper-review
+
+The original plugin provided the core 5-stage paper-review workflow,
+Bloom's-taxonomy quizzing, SM-2 spaced-repetition scheduling, citation
+resolution, and reMarkable-based annotation extraction.
+
+Adaptations in this fork:
+  * Removed the reMarkable / rmapi hardware dependency
+  * Added iPad reading workflow via iCloud Drive delivery
+  * Added a mobile-friendly HTML daily digest
+  * Added an arXiv author-allowlist curator with seminal-paper rotation
+  * Added a Mac launchd queue-watcher for 1-tap iPad "save to inbox" via
+    an Apple Shortcut writing to a shared iCloud file
+  * Added Apple Pencil / iOS Markup annotation extraction (highlights,
+    underlines, typed notes, Stamp/Ink rendered as PNGs for multimodal
+    transcription)
+  * Recalibrated Bloom's distribution toward higher cognitive levels
+    (Evaluate/Create) for advanced audiences
+
+All derivative code is released under the same MIT license as the original.

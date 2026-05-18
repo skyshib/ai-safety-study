@@ -1,6 +1,11 @@
 MIT License
 
-Copyright (c) 2026 Skylar Shibayama
+Original `paper-review` plugin: Copyright (c) 2025-2026 Titus Buckworth
+                                https://github.com/tbuckworth/claude-remote-setup
+Adaptations & curator extensions: Copyright (c) 2026 Skylar Shibayama
+
+See NOTICE for details of the relationship between this fork and the
+upstream work.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

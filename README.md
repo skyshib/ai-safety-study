@@ -2,7 +2,7 @@
 
 **A daily-reading and spaced-repetition workflow for becoming AI-safety literate, on top of [Claude Code](https://claude.com/claude-code).**
 
-Forked from and inspired by [tbuckworth/claude-remote-setup](https://github.com/tbuckworth/claude-remote-setup)'s `paper-review` plugin. Adapted for iPad reading (no reMarkable required) and a curator that auto-delivers fresh AI safety papers to your iPad each morning.
+> **Built on top of [Titus Buckworth's `paper-review` plugin](https://github.com/tbuckworth/claude-remote-setup/tree/main/plugins/paper-review).** All the load-bearing pieces of the review workflow — the 5-stage interactive review, Bloom's-taxonomy quizzing, SM-2 spaced-repetition scheduling, citation extraction & resolution — are Titus's design. This repo is a fork that swaps the reMarkable dependency for iPad-via-iCloud, adds a daily auto-curator, and adds Apple Pencil / iOS Markup annotation extraction. See [`NOTICE`](./NOTICE) for the full attribution.
 
 ## What it does
 
@@ -152,10 +152,13 @@ claude plugin uninstall paper-review@ai-safety-study
 rm -rf ~/ai-safety-study  # only if you want to delete all your reviews/data!
 ```
 
-## Credit
+## Credits
 
-Original `paper-review` plugin: [tbuckworth/claude-remote-setup](https://github.com/tbuckworth/claude-remote-setup). Adaptations here: dropped reMarkable dependency, added iPad-friendly delivery via iCloud + HTML digest, added arXiv author-allowlist curator with seminal rotation, added queue watcher for 1-tap iPad save.
+- **[Titus Buckworth](https://github.com/tbuckworth)** — original `paper-review` plugin in [claude-remote-setup](https://github.com/tbuckworth/claude-remote-setup). The whole review/quiz/SR loop is his.
+- This repo's adaptations: dropped reMarkable dependency, added iPad-friendly delivery via iCloud + mobile HTML digest, added arXiv author-allowlist curator with seminal-paper rotation, added Mac launchd queue-watcher for 1-tap iPad save, added Apple Pencil / iOS Markup annotation extraction.
+
+See [`NOTICE`](./NOTICE) for the full attribution detail.
 
 ## License
 
-MIT
+MIT — see [`LICENSE`](./LICENSE). Dual-copyrighted to Titus Buckworth (original work) and Skylar Shibayama (adaptations).
